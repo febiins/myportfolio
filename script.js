@@ -256,23 +256,6 @@ function initScrollReveal() {
 }
 
 /* ==========================================================================
-   Contact Form (Formspree Placeholder Guard)
-   ========================================================================== */
-function initContactForm() {
-  const form = document.getElementById("contactForm");
-  const status = document.getElementById("formStatus");
-  if (!form || !status) return;
-
-  form.addEventListener("submit", (event) => {
-    if (form.action.includes("YOUR_FORM_ID")) {
-      event.preventDefault();
-      status.textContent =
-        "Please replace YOUR_FORM_ID in index.html with your Formspree form ID to enable submissions.";
-    }
-  });
-}
-
-/* ==========================================================================
    Init
    ========================================================================== */
 document.addEventListener("DOMContentLoaded", () => {
@@ -280,7 +263,6 @@ document.addEventListener("DOMContentLoaded", () => {
   initMobileMenu();
   initActiveNav();
   initScrollReveal();
-  initContactForm();
 
   const yearEl = document.getElementById("year");
   if (yearEl) yearEl.textContent = new Date().getFullYear();
