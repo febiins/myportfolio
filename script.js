@@ -12,7 +12,7 @@ const projects = [
     role: "Team member",
     tags: ["Core PHP", "Antigravity"],
     status: "",
-    image: "",
+    image: "icswhmh.jpg",
     github: "",
     demo: "https://icswhmh.com/"
   },
@@ -23,7 +23,7 @@ const projects = [
     role: "Backend",
     tags: ["Core PHP", "Razorpay"],
     status: "",
-    image: "",
+    image: "rpay.png",
     github: "",
     demo: "https://rpay.rajagiri.edu/"
   },
@@ -34,41 +34,8 @@ const projects = [
     role: "Authentication, reviews and search",
     tags: ["Django", "SQLite", "Bootstrap"],
     status: "",
-    image: "",
+    image: "movue.jpg",
     github: "https://github.com/rharigowind/StarShip.git",
-    demo: ""
-  },
-  {
-    title: "Smart Parking Web App",
-    description:
-      "Web app built with Flask, HTML, CSS and JavaScript.",
-    role: "Real-time slot map",
-    tags: ["Flask", "HTML", "CSS", "JavaScript"],
-    status: "",
-    image: "",
-    github: "",
-    demo: ""
-  },
-  {
-    title: "Secure Document Exchange",
-    description:
-      "Document exchange pipeline built with FastAPI.",
-    role: "Sender side of the pipeline",
-    tags: ["FastAPI"],
-    status: "",
-    image: "",
-    github: "",
-    demo: ""
-  },
-  {
-    title: "Exam Question Paper Formatter",
-    description:
-      "Question paper formatting software built with Python.",
-    role: "Backend",
-    tags: ["Python"],
-    status: "In Progress",
-    image: "",
-    github: "https://github.com/Geethika36-pro/QST_PAPER_ALIGNMENT_SOFTWARE.git",
     demo: ""
   }
 ];
