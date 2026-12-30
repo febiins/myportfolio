@@ -178,13 +178,20 @@ function initActiveNav() {
 
   const updateActive = () => {
     const scrollPos = window.scrollY + 120;
+    const atBottom =
+      window.innerHeight + window.scrollY >=
+      document.documentElement.scrollHeight - 40;
     let currentId = "home";
 
-    sections.forEach((section) => {
-      if (scrollPos >= section.offsetTop) {
-        currentId = section.id;
-      }
-    });
+    if (atBottom) {
+      currentId = sections[sections.length - 1].id;
+    } else {
+      sections.forEach((section) => {
+        if (scrollPos >= section.offsetTop) {
+          currentId = section.id;
+        }
+      });
+    }
 
     navLinks.forEach((link) => {
       link.classList.toggle("active", link.getAttribute("href") === `#${currentId}`);

@@ -213,10 +213,8 @@ textarea {
 
 .nav-link:hover,
 .nav-link.active {
-  color: var(--text);
-  background-color: transparent;
-  box-shadow: inset 0 -2px 0 var(--accent);
-  border-radius: 0;
+  color: var(--accent);
+  background-color: var(--accent-soft);
 }
 
 .nav-cta {
@@ -407,6 +405,7 @@ textarea {
   padding-top: calc(var(--nav-height) + 3rem);
   display: flex;
   align-items: center;
+  overflow-x: clip;
   background: radial-gradient(
       circle at 78% 45%,
       rgba(255, 122, 26, 0.14) 0%,
@@ -565,25 +564,25 @@ textarea {
 
 .badge-java {
   top: 4%;
-  left: -8%;
+  left: -4%;
   animation-delay: 0s;
 }
 
 .badge-spring {
   top: 12%;
-  right: -12%;
+  right: -6%;
   animation-delay: 1.1s;
 }
 
 .badge-docker {
   bottom: 12%;
-  left: -10%;
+  left: -6%;
   animation-delay: 2.2s;
 }
 
 .badge-aws {
   bottom: 2%;
-  right: -4%;
+  right: -2%;
   animation-delay: 3.3s;
 }
 
@@ -994,6 +993,10 @@ textarea {
   padding: 1.25rem 1.35rem;
 }
 
+.contact-card > div {
+  min-width: 0;
+}
+
 .contact-card h3 {
   font-family: var(--font-heading);
   font-size: 0.96rem;
@@ -1180,6 +1183,14 @@ textarea {
     padding: 0.45rem 0.78rem;
   }
 
+  .nav-link:hover,
+  .nav-link.active {
+    color: var(--text);
+    background-color: transparent;
+    box-shadow: inset 0 -2px 0 var(--accent);
+    border-radius: 0;
+  }
+
   .nav-cta {
     width: auto;
   }
@@ -1190,7 +1201,7 @@ textarea {
   }
 
   .photo-orbit {
-    width: 340px;
+    width: min(320px, 100%);
   }
 
   .about-grid {
@@ -1200,10 +1211,6 @@ textarea {
 
   .tiles-grid {
     grid-template-columns: repeat(4, 1fr);
-  }
-
-  .contact-cards {
-    grid-template-columns: repeat(3, 1fr);
   }
 
   .footer-grid {
@@ -1220,7 +1227,11 @@ textarea {
     grid-template-columns: repeat(3, 1fr);
   }
 
+  .contact-cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
   .photo-orbit {
-    width: 360px;
+    width: min(350px, 100%);
   }
 }
